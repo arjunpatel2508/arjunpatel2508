@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there, I'm Arjun Patel 👋
 
-<!--
-**arjunpatel2508/arjunpatel2508** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**FPGA & Embedded Systems Developer | Hardware Acceleration | Digital Design**
 
-Here are some ideas to get you started:
+I build high-performance hardware/software co-design systems on **AMD/Xilinx Zynq UltraScale+ MPSoCs**, bridging bare-metal ARM firmware with custom **Vitis HLS** and **Vivado** RTL accelerators.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Core Tech Stack
+
+| **Hardware & EDA** | **Languages** | **Protocols & Interfaces** |
+| :--- | :--- | :--- |
+| Xilinx ZCU106, Vivado, Vitis HLS, Vitis Unified IDE | C, C++, Verilog, SystemVerilog | AXI4-Stream, AXI4-Lite, AXI DMA, DDR4 |
+
+---
+
+### 🚀 Featured Project
+* **ZCU106 Memory-to-Memory Hardware Video Processing Pipeline** — Real-time Sobel edge detection pipeline decoding H.264/MP4 in DDR memory on ARM Cortex-A53 and streaming frames via AXI DMA through a custom pipelined HLS accelerator (`6.79 ns` clock, `<1%` LUT/BRAM utilization). *(Pinned below!)*
