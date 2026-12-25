@@ -15,4 +15,4 @@ I build high-performance hardware/software co-design systems on **AMD/Xilinx Zyn
 ---
 
 ### 🚀 Featured Project
-* **Hardware-Accelerated Video Edge Detection System ** — Real-time Sobel edge detection pipeline decoding H.264/MP4 in DDR memory on ARM Cortex-A53 and streaming frames via AXI DMA through a custom pipelined HLS accelerator (`6.79 ns` clock, `<1%` LUT/BRAM utilization). *(Pinned below!)*
+* **Hardware-Accelerated Video Edge Detection System** *— Real-time Sobel edge detection pipeline decoding H.264/MP4 in DDR memory on ARM Cortex-A53 and streaming frames via AXI DMA through a custom pipelined HLS accelerator (`6.79 ns` clock, `<1%` LUT/BRAM utilization). *(Pinned below!)*
