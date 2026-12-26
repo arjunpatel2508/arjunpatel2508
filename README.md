@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="desk.gif" width="100%" alt="Late night debugging" />
+  <img src="https://pinimg.com" width="100%" alt="Late night debugging" />
 </p>
 
 ### Hi there, I'm Arjun Patel 👋
