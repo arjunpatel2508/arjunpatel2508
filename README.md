@@ -24,4 +24,3 @@ I build high-performance hardware/software co-design systems on **AMD/Xilinx Zyn
 * **[ZCU106 Sobel Image Edge Detection (AXI DMA)](https://github.com)** — End-to-end bare-metal hardware acceleration pipeline streaming grayscale image buffers from DDR4 memory through a custom 3×3 Sobel Vitis HLS IP core via AXI4-Stream and AXI DMA with cache coherency management.
 
 *(Both repositories are pinned below!)*
-
