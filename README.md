@@ -1,5 +1,5 @@
 <p align="center">
-<img width="500" height="226" alt="tenor_1" src="https://github.com/user-attachments/assets/09874160-8d70-4af5-97ac-060e17ae1e01" />
+<img width="220" height="123" alt="pretty-please-bob" src="https://github.com/user-attachments/assets/1e3fc2e5-d6e3-4c6a-92cf-7c8343a6073a" />
 </p>
 
 ### Hi there, I'm Arjun Patel 👋
