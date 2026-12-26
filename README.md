@@ -2,7 +2,7 @@
 
 **FPGA & Embedded Systems Developer | Hardware Acceleration | Digital Design**
 
-I build high-performance hardware/software co-design systems on **AMD/Xilinx Zynq UltraScale+ MPSoCs**, bridging bare-metal ARM firmware with custom **Vitis HLS** and **Vivado** RTL accelerators.
+I build high-performance hardware/software co-design systems on **AMD/Xilinx Zynq UltraScale+ MPSoCs**, bridging bare-metal ARM firmware with custom **Vitis HLS** and **Vivado** RTL accelerators for real-time image and video processing.
 
 ---
 
@@ -14,5 +14,9 @@ I build high-performance hardware/software co-design systems on **AMD/Xilinx Zyn
 
 ---
 
-### 🚀 Featured Project
-* **Hardware-Accelerated Video Edge Detection System** *— Real-time Sobel edge detection pipeline decoding H.264/MP4 in DDR memory on ARM Cortex-A53 and streaming frames via AXI DMA through a custom pipelined HLS accelerator (`6.79 ns` clock, `<1%` LUT/BRAM utilization). *(Pinned below!)*
+### 🚀 Featured Projects
+
+* **[Hardware-Accelerated Video Edge Detection System](https://github.com)** — Real-time memory-to-memory Sobel edge detection pipeline decoding H.264/MP4 in DDR memory on ARM Cortex-A53 and streaming frames via AXI DMA through a custom pipelined HLS accelerator (`6.79 ns` clock, `<1%` LUT/BRAM utilization).
+* **[ZCU106 Sobel Image Edge Detection (AXI DMA)](https://github.com)** — End-to-end bare-metal hardware acceleration pipeline streaming grayscale image buffers from DDR4 memory through a custom 3×3 Sobel Vitis HLS IP core via AXI4-Stream and AXI DMA with cache coherency management.
+
+*(Both repositories are pinned below!)*
