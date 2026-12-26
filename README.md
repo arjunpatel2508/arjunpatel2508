@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://vercel.app" width="100%" />
+  <img width="100%" alt="gif" src="https://github.com/user-attachments/assets/a77c9d91-d355-4dd6-bcb2-d1dfc7ac8794" />
 </p>
 
 ### Hi there, I'm Arjun Patel 👋
