@@ -1,5 +1,5 @@
 <p align="center">
- <img width="640" height="269" alt="gif" src="https://github.com/user-attachments/assets/a4240923-9358-4b34-920c-947a46059648" />
+<img width="500" height="226" alt="tenor_1" src="https://github.com/user-attachments/assets/09874160-8d70-4af5-97ac-060e17ae1e01" />
 </p>
 
 ### Hi there, I'm Arjun Patel 👋
