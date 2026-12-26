@@ -1,5 +1,5 @@
 <p align="center">
-<img width="220" height="123" alt="pretty-please-bob" src="https://github.com/user-attachments/assets/1e3fc2e5-d6e3-4c6a-92cf-7c8343a6073a" />
+<img width="640" height="269" alt="gif" src="https://github.com/user-attachments/assets/0b7520fa-77ad-459b-8e4b-fcd71e7c446f" />
 </p>
 
 ### Hi there, I'm Arjun Patel 👋
